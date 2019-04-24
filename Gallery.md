@@ -1,0 +1,29 @@
+<p align="center">
+<h1 align="center">Pseudofinder</h1>
+<h5 align="center">Welcome to the pseudofinder wiki! Here you will find some examples of the results from this program.</h5>
+</p>
+<br>
+
+## Table of contents
+- [Introduction](#introduction)
+- [Candidatus Tremblaya princeps PCIT](#candidatus-tremblaya-princeps-PCIT)
+- [Candidatus Sodalis pierantonius](#candidatus-sodalis-pierantonius)
+- [Candidatus Sodalis glossinidius](##candidatus-sodalis-glossinidius)
+
+## Introduction
+Below you will find examples of genomes annotated with a combination of Prokka [https://github.com/tseemann/prokka] and Pseudofinder using the UniProtKB/Swiss-Prot database [https://www.uniprot.org].
+
+## Candidatus Tremblaya princeps PCIT
+Reference: [https://doi.org/10.1016/j.cub.2011.06.051]
+![Map]()
+![Visualize]()
+
+## Candidatus Sodalis pierantonius
+Reference: [https://doi.org/10.1093/gbe/evt210]
+![Map]()
+![Visualize]()
+
+## Candidatus Sodalis glossinidius
+Reference: [https://doi.org/10.1101/gr.4106106]
+![Map]()
+![Visualize]()
