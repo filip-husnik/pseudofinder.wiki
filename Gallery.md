@@ -11,12 +11,12 @@
 - [Candidatus Sodalis glossinidius](##candidatus-sodalis-glossinidius)
 
 ## Introduction
-Below you will find examples of genomes annotated with a combination of Prokka [https://github.com/tseemann/prokka] and Pseudofinder using the UniProtKB/Swiss-Prot database [https://www.uniprot.org].
+Below you will find examples of genomes annotated with a combination of Prokka [https://github.com/tseemann/prokka] and Pseudofinder using default settings and the UniProtKB/Swiss-Prot database [https://www.uniprot.org].
 
 ## Candidatus Tremblaya princeps PCIT
 Reference: [https://doi.org/10.1016/j.cub.2011.06.051]
-![Map]()
-![Visualize]()
+![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_map.png)
+![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_3d.png)
 
 ## Candidatus Sodalis pierantonius
 Reference: [https://doi.org/10.1093/gbe/evt210]
