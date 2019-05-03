@@ -20,10 +20,10 @@ Reference: [https://doi.org/10.1016/j.cub.2011.06.051]
 
 ## Candidatus Sodalis pierantonius
 Reference: [https://doi.org/10.1093/gbe/evt210]
-![Map]()
+![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_pierantonius_map.png)
 ![Visualize]()
 
 ## Candidatus Sodalis glossinidius
 Reference: [https://doi.org/10.1101/gr.4106106]
-![Map]()
+![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_glossinidius_map.png)
 ![Visualize]()
