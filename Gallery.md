@@ -21,7 +21,7 @@ Reference: [An Interdependent Metabolic Patchwork in the Nested Symbiosis of Mea
 ## Candidatus Sodalis pierantonius
 Reference: [Genome Degeneration and Adaptation in a Nascent Stage of Symbiosis](https://doi.org/10.1093/gbe/evt210)
 ![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_pierantonius_map.png)
-![Visualize]()
+![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_pierantonius_3d.png)
 
 ## Candidatus Sodalis glossinidius
 Reference: [Massive genome erosion and functional adaptations provide insights into the symbiotic lifestyle of Sodalis glossinidius in the tsetse host](https://doi.org/10.1101/gr.4106106)
