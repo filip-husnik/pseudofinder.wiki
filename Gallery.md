@@ -11,10 +11,28 @@
 - [Candidatus Sodalis glossinidius](##candidatus-sodalis-glossinidius)
 
 ## Introduction
-Below you will find examples of genomes annotated with a combination of [Prokka](https://github.com/tseemann/prokka) and Pseudofinder using default settings and the [UniProtKB/Swiss-Prot database](https://www.uniprot.org).
+Below you will find examples of genomes annotated with a combination of [Prokka](https://github.com/tseemann/prokka) and Pseudofinder using default settings and the [UniProtKB/Swiss-Prot database](https://www.uniprot.org). 
+
+This was done using the following script:
+```bash
+prokka --rfam --compliant [genome.fa]
+
+python3 pseudofinder annotate \
+    --genome [prokka_annotation.gbk] \
+    --outprefix [prefix] \
+    --database [uniprot/swiss-prot database]
+
+python3 pseudofinder visualize \
+    --genome [prokka_annotation.gbk] \
+    --outprefix [prefix] \
+    --blastp [blastp_output] \
+    --blastx [blastx_output] \
+    --logfile [log]
+```
 
 ## Candidatus Tremblaya princeps PCIT
-Reference: [An Interdependent Metabolic Patchwork in the Nested Symbiosis of Mealybugs](https://doi.org/10.1016/j.cub.2011.06.051)
+### Reference
+[An Interdependent Metabolic Patchwork in the Nested Symbiosis of Mealybugs](https://doi.org/10.1016/j.cub.2011.06.051)
 ![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_map.png)
 ![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_3d.png)
 
