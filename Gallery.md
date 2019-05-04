@@ -26,4 +26,4 @@ Reference: [Genome Degeneration and Adaptation in a Nascent Stage of Symbiosis](
 ## Candidatus Sodalis glossinidius
 Reference: [Massive genome erosion and functional adaptations provide insights into the symbiotic lifestyle of Sodalis glossinidius in the tsetse host](https://doi.org/10.1101/gr.4106106)
 ![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_glossinidius_map.png)
-![Visualize]()
+![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_glossinidius_3d.png)
