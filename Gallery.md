@@ -72,7 +72,7 @@ The <i>Tremblaya princeps</i> genome annotation from McCutcheon & von Dohlen was
 | rpmH           | not annotated    | No                   | Yes               | Recovered unannotated gene (vs prokka)                                                                                                                                                        |
 | TPCIT_040      | not annotated    | No                   | Yes               | Recovered unannotated gene (vs prokka)                                                                                                                                                        |
 
-Of the 23 pseudogene flags from Pseudofinder, 10 matched perfectly to the original annotation. There were also 7 new candidate pseudogenes uncovered, and 6 genes that were not detected by Prokka but were recovered by Pseudofinder. Lastly, there were 9 missed previously annotated pseudogenes. As shown in the table above, these pseudogenes were missed due to lack of similar genes in the database used. 
+Of the 23 pseudogene flags from Pseudofinder, 10 matched perfectly to the original annotation. There were also 7 new candidate pseudogenes uncovered, and 6 genes that were not detected by Prokka but were recovered by Pseudofinder. Lastly, there were 9 missed previously annotated pseudogenes. As shown in the table above, these pseudogenes were mostly missed due to lack of similar genes in the database used.
 
 ![Pie chart](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_piechart.png)
 
