@@ -72,28 +72,28 @@ The <i>Tremblaya princeps</i> genome annotation from McCutcheon & von Dohlen was
 
 Of the 23 pseudogene flags from Pseudofinder, 10 matched perfectly to the original annotation. There were also 7 new candidate pseudogenes uncovered, and 6 genes that were not detected by Prokka but were recovered by Pseudofinder. Lastly, there were 9 missed previously annotated pseudogenes. As shown in the table above, these pseudogenes were mostly missed due to lack of similar genes in the database used.
 
-![Pie chart](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_piechart.png)
+![Pie chart](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/tremblaya_princeps_pcit_piechart.png)
 
 Genome plots such as the one shown below are generated with every annotation run of pseudofinder, showing the original genes on the inner track in blue and the pseudogene candidates on the outer track in red.
 
-![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_map.png)
+![Map](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/tremblaya_princeps_pcit_map.png)
 
 The visualize command shows how the sensitivity of pseudogene detection can be modified through various combinations of settings.
 
-![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/tremblaya_princeps_pcit_3d.png)
+![Visualize](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/tremblaya_princeps_pcit_3d.png)
 
 ## Candidatus Sodalis pierantonius
 Reference: [Genome Degeneration and Adaptation in a Nascent Stage of Symbiosis](https://doi.org/10.1093/gbe/evt210)
 
 This genome is too large to make as detailed of a comparison as shown above with <i>Tremblaya princeps</i>, but shows how Pseudofinder can scale up to larger bacterial genomes.
 
-![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_pierantonius_map.png)
-![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_pierantonius_3d.png)
+![Map](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/sodalis_pierantonius_map.png)
+![Visualize](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/sodalis_pierantonius_3d.png)
 
 ## Candidatus Sodalis glossinidius
 Reference: [Massive genome erosion and functional adaptations provide insights into the symbiotic lifestyle of Sodalis glossinidius in the tsetse host](https://doi.org/10.1101/gr.4106106)
 
 As with Candidatus <i>Sodalis pierantonius</i>, the visualizations below show how Pseudofinder can function on larger bacterial genomes.
 
-![Map](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_glossinidius_map.png)
-![Visualize](https://github.com/filip-husnik/pseudo-finder/blob/master/wiki_images/sodalis_glossinidius_3d.png)
+![Map](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/sodalis_glossinidius_map.png)
+![Visualize](https://github.com/filip-husnik/pseudofinder/blob/master/wiki_images/sodalis_glossinidius_3d.png)
