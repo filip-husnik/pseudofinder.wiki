@@ -25,8 +25,6 @@ python3 pseudofinder annotate \
 python3 pseudofinder visualize \
     --genome [prokka_annotation.gbk] \
     --outprefix [prefix] \
-    --blastp [blastp_output] \
-    --blastx [blastx_output] \
     --logfile [log]
 ```
 
