@@ -1,1 +1,0 @@
-We appreciate any critical comments or suggestions for improvements. Please raise issues or submit pull requests.
